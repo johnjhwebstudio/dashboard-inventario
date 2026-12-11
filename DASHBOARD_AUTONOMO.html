@@ -445,8 +445,8 @@ body:not(.light) .ct{text-shadow:0 0 10px rgba(129,140,248,.28)}
 <div class="hdr">
   <div class="ht">
     <h1>Dashboard de Inventario</h1>
-    <p id="fecha-lbl">2026-12-09 · Datos publicados: 09-Dic-2026 · 17:36 hrs · Actualizado con datos reales</p>
-    <p id="reloj-vivo" style="font-size:.75rem;opacity:.6;margin:2px 0 0">🕐 Hora actual: <span id="reloj-vivo-val">17:36:43</span> · esta página está viva</p>
+    <p id="fecha-lbl">2026-12-09 · Datos publicados: 11-Dic-2026 · 07:45 hrs · Actualizado con datos reales</p>
+    <p id="reloj-vivo" style="font-size:.75rem;opacity:.6;margin:2px 0 0">🕐 Hora actual: <span id="reloj-vivo-val">07:45:29</span> · esta página está viva</p>
     <p id="memoria-lbl" style="font-size:.72rem;opacity:.75;margin:4px 0 0;font-weight:700">🔒 Memoria de este archivo: snapshot base 2026-12-07 · 380 folios de cliente ya guardados — verifica que sea la última versión publicada antes de cargar XLS nuevos</p>
   </div>
   <div class="hbts">
@@ -477,7 +477,7 @@ body:not(.light) .ct{text-shadow:0 0 10px rgba(129,140,248,.28)}
 
 <!-- STATUS BAR (oculto hasta tener datos) -->
 <div id="status-bar" style="display: flex;">
-  <div class="sb-item">📅 Fecha: <span class="sb-val" id="sb-fecha">2026-12-09 · 17:36 hrs</span></div>
+  <div class="sb-item">📅 Fecha: <span class="sb-val" id="sb-fecha">2026-12-09 · 07:45 hrs</span></div>
   <div class="sb-sep">·</div>
   <div class="sb-item">Registros: <span class="sb-val" id="sb-regs">10,563 equipos</span></div>
   <div class="sb-sep">·</div>
@@ -6624,8 +6624,8 @@ function loadHistory(){ /* deshabilitado a propósito: siempre se usa la semilla
 // alguien arrastra XLS en su propia pestaña (en memoria, no persiste al recargar).
 // Fecha + hora reales en que Claude generó esta actualización (se hornea cada entrega;
 // el negocio se procesa un día y se presenta al siguiente, por eso queda registrada la hora exacta).
-let ULTIMA_ACTUALIZACION='09-Dic-2026 · 17:36 hrs';
-let ULTIMA_HORA='17:36 hrs';
+let ULTIMA_ACTUALIZACION='11-Dic-2026 · 07:45 hrs';
+let ULTIMA_HORA='07:45 hrs';
 let ULTIMO_BREAKDOWN={"fecha":"2026-12-09","inv":{"portatiles":2942,"ordenadores":756,"impresoras":173,"monitores":664,"servidores":32,"otros":5996},"rent":{"portatiles":1719,"ordenadores":203,"impresoras":51,"monitores":396,"servidores":8,"otros":2522},"disp":{"portatiles":1198,"ordenadores":552,"impresoras":120,"monitores":268,"servidores":24,"otros":3453},"dano":{"portatiles":25,"ordenadores":1,"impresoras":2,"monitores":0,"servidores":0,"otros":21},"rent_lp":{"portatiles":1252,"ordenadores":175,"impresoras":39,"monitores":348,"servidores":3,"otros":1724},"rent_cp":{"portatiles":467,"ordenadores":28,"impresoras":12,"monitores":48,"servidores":5,"otros":796}};
 function saveBreakdown(fecha,brk){
   ULTIMO_BREAKDOWN={fecha,...brk}; // solo en memoria, para que el modal lo muestre en esta misma sesión
